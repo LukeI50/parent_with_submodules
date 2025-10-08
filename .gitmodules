@@ -1,0 +1,6 @@
+[submodule "branch_test-2"]
+	path = branch_test-2
+	url = https://github.com/LukeI50/branch_test-2.git
+[submodule "testing_branch_maker"]
+	path = testing_branch_maker
+	url = https://github.com/LukeI50/testing_branch_maker.git
